@@ -23,8 +23,8 @@ package mn.edu.must.sqat;
  *   <li>бүх тооцоо бүхэл тоогоор (int)</li>
  * </ul>
  *
- * <p>АНХААР: доорх хэрэгжүүлэлт спецификациас ХЭД ХЭДЭН газар зөрдөг.
- * Таны ажил — спецификациас тест бичиж зөрүүг илрүүлээд засах.</p>
+ * <p>Хэрэгжүүлэлт дээрх спецификацтай таарна. Засварууд: 6 нас хүүхэд,
+ * 65 нас ахмад, амралтын нэмэгдэл яг 20%.</p>
  */
 public final class TicketPricing {
 
@@ -52,7 +52,7 @@ public final class TicketPricing {
         }
         int price = basePrice(age);
         if (weekend) {
-            price = price + price / 20;
+            price = price + price * 20 / 100;
         }
         if (groupSize >= 10) {
             price = price * 85 / 100;
