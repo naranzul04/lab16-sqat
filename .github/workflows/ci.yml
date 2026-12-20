@@ -13,10 +13,6 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
-        with:
-          # pull_request нь өөрөөр base-тай merge commit-ыг шалгана.
-          # main дээр засвар аль хэдийн байгаа тул заагийн тест тэнд ногоон гарна.
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
 
       - uses: actions/setup-java@v6
         with:
