@@ -69,6 +69,4 @@ Equivalence partitioning-ээр насыг зургаан ангид, бүлги
 | `results/pit-before.txt` | 32 / 32 (100%) |
 | `results/pit-after.txt` | 32 / 32 (100%) |
 
-`results/direct-push-rejected.txt` нь GitHub дээр main-ийн ruleset тавьсны дараа шууд push-ийн татгалзсан гаралт. Тэр файлыг branch protection шалгасны дараа PR-аар нэмнэ.
-
-test
+`results/direct-push-rejected.txt` нь ruleset идэвхжсэний дараа `main` руу шууд push хийхэд ирсэн татгалзал: өөрчлөлт pull request-ээр орох ёстой, status check `build` шаардлагатай.
